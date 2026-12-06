@@ -1,0 +1,4 @@
+node_modules
+.env
+.git
+.gitignoredocker build -t notes-api .
